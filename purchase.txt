@@ -1,0 +1,6 @@
+2025-12-01T18:30:03.490Z | Amount: 1000 | Price per oz: 2006.00 | Gold sold: 0.50
+2025-12-01T18:30:15.527Z | Amount:  | Price per oz: 2093.00 | Gold sold: 0.00
+2025-12-01T18:31:28.522Z | Amount: 2000 | Price per oz: 2098.00 | Gold sold: 0.95
+2025-12-01T18:31:34.399Z | Amount:  | Price per oz: 2038.00 | Gold sold: 0.00
+2025-12-01T18:34:07.074Z | Amount: £1000000 | Price per oz: £2065.00 | Gold sold: 484.26 oz
+2025-12-01T18:34:32.992Z | Amount: £100000000 | Price per oz: £2080.00 | Gold sold: 48076.92 oz
